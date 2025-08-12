@@ -8,7 +8,14 @@ datasource db {
 }
 
 model Todo {
-  id        Int      @id @default(autoincrement())
-  title     String
-  createdAt DateTime  @default(now())
+  id           Int       @id @default(autoincrement())
+  title        String
+  createdAt    DateTime  @default(now())
+  dueDate      DateTime?
+  imageUrl     String?
+  duration     Int       @default(1) // Duration in days
+  
+  // Self-referential many-to-many relation for dependencies
+  dependencies Todo[]    @relation("TodoDependencies")
+  dependents   Todo[]    @relation("TodoDependencies")
 }

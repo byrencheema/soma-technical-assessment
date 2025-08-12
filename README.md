@@ -83,21 +83,11 @@ I have successfully implemented all three parts of the technical assessment:
     - Displays a comprehensive table with all timing calculations
     - Highlights critical tasks in red
 
-### Technical Implementation Details:
+### Technical Implementation:
 - **Database**: Updated Prisma schema with self-referential many-to-many relation for dependencies
 - **API**: Created RESTful endpoints for dependency management and critical path calculation
 - **Frontend**: Built React components for dependency management and visualization
 - **Algorithm**: Implemented Critical Path Method (CPM) with forward and backward pass calculations
-
-### Key Features:
-1. Clean, intuitive UI that extends the existing design
-2. Real-time updates when dependencies are added/removed
-3. Comprehensive error handling and validation
-4. Performance optimized with async operations
-5. Responsive design that works on various screen sizes
-6. Updated text colors from grey to black for improved readability
-
-The application now provides a complete project management solution with task scheduling, visual representation, and critical path analysis to help users understand which tasks are most important for project completion.
 
 ### Screenshot:
 ![Todo App with All Features](screenshots/main-view.png)
